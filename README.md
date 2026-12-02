@@ -27,7 +27,7 @@ batget install bac
 
 ## Status
 
-The code follows the second banix calling convention. No release yet.
+Works. The code follows the second banix calling convention; output and exit codes match the first version. Every command also comes as one `.bat` file in the release.
 
 ## License
 
