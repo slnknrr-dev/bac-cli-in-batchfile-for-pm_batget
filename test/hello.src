@@ -1,0 +1,22 @@
+@rem hello([-n NAME] [--shout]): N in env:ERRORLEVEL
+@rem   greetSomeone(name, shout)
+:hello
+@set ".hl.n=world"&@set ".hl.s="
+@goto .argp.parse
+
+:arg[-n][--name]
+@set ".argp.ret=hl.n"&@goto .argp.take
+  :hl.n
+  @if defined .argp.end (@goto .argp.need)
+@set .hl.n=%.argp.e%
+@goto .argp.next
+
+:arg[--shout]
+@set ".hl.s=1"&@goto .argp.next
+
+:main
+  @if defined .hl.s (@echo HELLO, %.hl.n%!) else (@echo hello, %.hl.n%)
+@for %%V in (.hl.n .hl.s) do @set "%%V="
+@for %%P in (argv[ argk[) do @for /f "delims==" %%V in ('@set %%P 2^>NUL') do @set "%%V="
+@set "argc="&@set "ERRORLEVEL=0"&@goto .std.err.out
+

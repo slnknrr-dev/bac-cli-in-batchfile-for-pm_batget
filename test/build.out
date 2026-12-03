@@ -1,0 +1,11 @@
+bac: 0
+ok no library file is called
+hello, world
+hello, banix
+HELLO, big world!
+banix-hello: option requires an argument -- 'n'
+Try 'banix-hello --help' for more information.
+exit 2
+banix-hello: unrecognized option '--nope'
+Try 'banix-hello --help' for more information.
+exit 2

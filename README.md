@@ -5,7 +5,7 @@ Compiler for banix: builds one batch file from a command and every library it ca
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.1.1 |
 | category | dev |
 | bin | `bac` |
 | depends | [argp][] |
